@@ -1,0 +1,7 @@
+# Dependencies
+
+This project is intended to use only the Python standard library and requires no third-party packages.
+
+Python 3 is required. The project report records testing with Python 3.13 on Windows.
+
+If the source code later adds third-party imports, list the required packages here with pinned or bounded versions and update this note.
