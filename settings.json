@@ -1,0 +1,32 @@
+{
+ "names": {
+  "92:52:b2:aa:09:06": "my phone",
+  "46:c6:34:ce:a4:4f": "yudhis",
+  "127.0.0.1": "my pc"
+ },
+ "lists": {
+  "92:52:b2:aa:09:06": "white",
+  "46:c6:34:ce:a4:4f": "white"
+ },
+ "access": "whitelist",
+ "filter": {
+  "on": true,
+  "cats": [
+   "Social media",
+   "Video streaming"
+  ],
+  "custom": [
+   "wechat.com",
+   "qq.com"
+  ],
+  "sched": {
+   "on": false,
+   "start": "08:00",
+   "end": "17:00"
+  },
+  "big": {
+   "on": false,
+   "mb": 20
+  }
+ }
+}
